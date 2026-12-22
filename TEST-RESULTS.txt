@@ -1,0 +1,18 @@
+PASS — Required fields, invalid sender and invalid known domain
+PASS — Body maximum length
+PASS — Valid input with optional domain
+PASS — Known sender domain comparison ignores case
+PASS — Low score retains unverified authenticity guidance
+PASS — Domain mismatch plus password term scores 6
+PASS — Repeated urgency counts once
+PASS — Sensitive rule uses whole words, case-insensitive
+PASS — An unexpected attachment counts two points
+PASS — URL-like text is identified without a network operation
+PASS — All five rules produce maximum 10 and 5 matches
+PASS — Score label boundaries 0–2, 3–5, 6–10
+PASS — Six fictional practice records; five valid quiz questions
+PASS — Quiz grading yields 4/5 = 80%
+PASS — No unsafe innerHTML or network/storage API in source
+
+Core logic tests passed: 15/15
+Browser UI tests: included separately; not executed in creation environment because Chromium executable was unavailable.
